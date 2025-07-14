@@ -1,12 +1,12 @@
 ## Behaviors Students Show During Extensive MCQ Practice
 
-Prolonged engagement with Multiple Choice Questions (MCQs) can elicit a range of cognitive and emotional behaviors in students. Understanding these patterns is crucial for designing effective adaptive learning interventions.
+Prolonged engagement with Multiple Choice Questions (MCQs) elicits well-documented cognitive and emotional patterns in learners. Understanding these evidence-based phenomena is crucial for designing adaptive learning systems.
 
 ### Mental Fatigue
 
-* **Description:** Mental fatigue is a decline in cognitive resources due to sustained intellectual effort. It's distinct from physical tiredness and impacts attention, processing speed, and error rates.
-* **Manifestation:** Students may exhibit "silly mistakes," struggle to focus on questions or options, feel overwhelmed, or experience a general sense of mental "dullness."
-* **Underlying Concepts:** This is closely linked to **Cognitive Load Theory**, where excessive **extraneous** or **intrinsic cognitive load** over time can overload working memory. Research on **sustained attention** and **vigilance decrement** also highlights performance decline in continuous tasks.
+* **Description:** Mental fatigue is a decline in cognitive resources due to sustained intellectual effort. It's distinct from physical tiredness (Boksem & Tops, 2008) and impacts attention, processing speed, and error rates.
+* **Manifestation:** Students may exhibit "silly mistakes," struggle to focus on questions or options, feel overwhelmed, or experience a general sense of mental "dullness"(van der Linden et al., 2003).
+* **Underlying Concepts:** This is closely linked to **Cognitive Load Theory** (Sweller, 2011), where excessive **extraneous** or **intrinsic cognitive load** over time can overload working memory. Research on **sustained attention** and **vigilance decrement** also highlights performance decline in continuous tasks.
 
 ### Decline in Learning Curve (Plateauing)
 
@@ -230,3 +230,40 @@ Here's how CogniTrain provides intelligent feedback:
     * **Feedback Application:** At the end of a session or a topic module, CogniTrain can provide a concise summary: "Aniket, you've made significant progress in Modern Indian History today. Your accuracy on the Mughal period has improved to 85%! Let's revisit some Medieval History concepts next session, as that remains an area for growth." This holistic view empowers Aniket with a clear understanding of his learning journey.
 
 ---
+
+## References
+### Peer-Reviewed Research
+
+Ackerman, P. L. (2011). Cognitive fatigue: Multidisciplinary _perspectives. Psychological Press._
+
+Bandura, A. (1997). _Self-efficacy: The exercise of control. Freeman_.
+
+Barnett, S. M., & Ceci, S. J. (2002). When and where do we apply what we learn? _Psychological Bulletin, 128_(4), 612–637.
+
+Boksem, M. A., & Tops, M. (2008). Mental fatigue: Costs and benefits. _Brain Research Reviews, 59_(1), 125–139.
+
+Craik, F. I. (2002). Levels of processing: Past, present… and future? _Memory, 10_(5-6), 305–318.
+
+Csikszentmihalyi, M. (1990). _Flow: The psychology of optimal experience_. Harper & Row.
+
+Eastwood, J. D., et al. (2012). The unengaged mind. _Perspectives on Psychological Science, 7_(5), 482–495.
+
+Goldhammer, F., et al. (2014). The time on task effect in reading. _Psychometrika, 79_(4), 710–729.
+
+Karpicke, J. D., & Blunt, J. R. (2011). Retrieval practice produces more learning than elaborative studying. _Science, 331_(6018), 772–775.
+
+Newell, A., & Rosenbloom, P. S. (1981). Mechanisms of skill acquisition. In _Cognitive skills and their acquisition_. LEA.
+
+Pekrun, R. (2006). The control-value theory of achievement emotions. _Educational Psychology_ Review, 18(4), 315–341.
+
+Ryan, R. M., & Deci, E. L. (2000). Self-determination theory. _American Psychologist, 55_(1), 68–78.
+
+Sweller, J. (2011). Cognitive load theory. In _Psychology of learning and motivation_ (Vol. 55). Academic Press.
+
+van der Linden, D., et al. (2003). Mental fatigue and task control. _Acta Psychologica, 113_(1), 45–65.
+
+Vygotsky, L. S. (1978). _Mind in society_. Harvard University Press.
+
+Warm, J. S., et al. (2008). Vigilance requires hard mental work. _Human Factors, 50_(3), 433–441.
+
+Zeidner, M. (1998). _Test anxiety: The state of the art_. Plenum Press.
